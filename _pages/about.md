@@ -28,3 +28,4 @@ For further details, please see the following sections:
 - **[Publications]({{ base_path }}/publications/)**: Peer-reviewed journal articles, international conferences, and domestic conferences.
 - **[Talks]({{ base_path }}/talks/)**: Conference presentations and oral talks.
 - **[CV]({{ base_path }}/cv/)**: Education, research history, awards, scholarships, awarded grants, and languages/qualifications.
+- **[Other]({{ base_path }}/other/)**: Pre-academic life and personal life.

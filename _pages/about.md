@@ -17,7 +17,7 @@ My research focuses on **spacecraft trajectory optimization**, **nonlinear optim
 
 During my undergraduate studies, I studied global optimization methods for spacecraft trajectories based on the **stochastic Newton method**, applying control-system stability analysis to extend conventional local optimization algorithms into global search methods.
 
-In my master's program, I worked on the design and optimization of **Low-Thrust Multiple Gravity Assist (LTGA)** trajectories by combining genetic algorithms with local optimization methods based on Newton's method.
+In my master's program, I worked on the design and optimization of **Low-Thrust Multiple Gravity Assist (LTGA)** trajectories by using **shape-based methods** alongside genetic algorithms for computationally cheap global search, combined with local optimization methods based on Newton's method.
 
 Currently, I am extending these lines of research by combining **machine learning** to improve the efficiency of global search with high-precision trajectory optimization methods grounded in **optimal control theory**.
 

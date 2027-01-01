@@ -23,39 +23,10 @@ During my master's program, I combined genetic algorithms with Newton-method-bas
 
 Currently, I am developing these works further by integrating machine learning to improve global search efficiency with high-precision trajectory optimization techniques based on optimal control theory.
 
-## Publications
+## Publications & Talks
 
-{% if site.publication_category -%}
-{%- for category in site.publication_category -%}
-{%- assign title_shown = false -%}
-{%- for post in site.publications reversed -%}
-{%- if post.category != category[0] -%}{%- continue -%}{%- endif -%}
-{%- unless title_shown -%}
-<h3>{{ category[1].title }}</h3>
-<ul>
-{%- assign title_shown = true -%}
-{%- endunless -%}
-{% include archive-single-cv.html %}
-{%- endfor -%}
-{%- if title_shown -%}
-</ul>
-{%- endif -%}
-{%- endfor -%}
-{%- else -%}
-<ul>
-{%- for post in site.publications reversed -%}
-{% include archive-single-cv.html %}
-{%- endfor -%}
-</ul>
-{%- endif %}
-
-## Presentations / Talks
-
-<ul>
-{%- for post in site.talks reversed -%}
-{% include archive-single-talk-cv.html %}
-{%- endfor -%}
-</ul>
+* **[Publications]({{ base_path }}/publications/)**: Peer-reviewed journal articles, international conferences, and domestic conferences.
+* **[Talks]({{ base_path }}/talks/)**: Conference presentations and oral talks.
 
 ## Awards
 

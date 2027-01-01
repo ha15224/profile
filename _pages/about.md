@@ -7,6 +7,8 @@ redirect_from:
   - /about.html
 ---
 
+{% include base_path %}
+
 I am a Ph.D. student in the Department of Aeronautics and Astronautics, Graduate School of Engineering, **Kyoto University** (京都大学大学院 工学研究科 航空宇宙工学専攻).
 
 My research focuses on **spacecraft trajectory optimization**, **nonlinear optimal control**, and **stochastic optimization algorithms**.
@@ -23,6 +25,6 @@ Currently, I am extending these lines of research by combining **machine learnin
 
 For further details, please see the following sections:
 
-- **[Publications](/publications/)**: Peer-reviewed journal articles, international conferences, and domestic conferences.
-- **[Talks](/talks/)**: Conference presentations and oral talks.
-- **[CV](/cv/)**: Education, research history, awards, scholarships, awarded grants, and languages/qualifications.
+- **[Publications]({{ base_path }}/publications/)**: Peer-reviewed journal articles, international conferences, and domestic conferences.
+- **[Talks]({{ base_path }}/talks/)**: Conference presentations and oral talks.
+- **[CV]({{ base_path }}/cv/)**: Education, research history, awards, scholarships, awarded grants, and languages/qualifications.

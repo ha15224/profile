@@ -1,7 +1,9 @@
 {% include base_path %}
 
-{% if site.url %}
+{% if site.url and site.url != "" %}
   {% assign seo_url = site.url | append: site.baseurl %}
+{% elsif site.original_url and site.original_url != "" %}
+  {% assign seo_url = site.original_url %}
 {% endif %}
 {% assign seo_url = seo_url | default: site.github.url %}
 {% if seo_url %}

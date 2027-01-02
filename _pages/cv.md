@@ -61,4 +61,4 @@ Currently, I am developing these works further by integrating machine learning t
 * **English**:
   * TOEFL iBT: 116/120 (2022)
 * **Japanese**:
-  * 日本語能力試験 (JLPT): N1 (2019)
+  * 日本語能力試験 (JLPT): N1 170/180 (2019)

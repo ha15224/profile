@@ -28,6 +28,10 @@ Currently, I am developing these works further by integrating machine learning t
 * **[Publications]({{ base_path }}/publications/)**: Peer-reviewed journal articles, international conferences, and domestic conferences.
 * **[Talks]({{ base_path }}/talks/)**: Conference presentations and oral talks.
 
+## Teaching Experience
+
+* **2025~**: Teaching Assistant (TA), 航空宇宙工学実験
+
 ## Awards
 
 * **The Award of the Excellent Student Presentation**, The Executive Committee of the 68th Annual Conference of the Institute of Systems, Control and Information Engineers, May 24, 2024.

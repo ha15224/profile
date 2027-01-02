@@ -1,6 +1,6 @@
 ---
 permalink: /
-title: "Gyeongrok Ha（河 景録）"
+title: "Profile"
 author_profile: true
 redirect_from:
   - /about/

@@ -14,3 +14,5 @@ I grew up in Singapore during my early years before returning to South Korea, wh
 ## Personal life
 
 Outside of research, my hobbies include motorbiking around the Kansai (関西) and Chugoku (中国) regions, skiing during the winter seasons, and reading.
+
+I'm open to making new friends and connections! If you want to discuss research, life in Japan, or anything else over a few drinks, feel free to contact me on Instagram (ID: rok_kyoto).
